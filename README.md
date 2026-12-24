@@ -31,6 +31,8 @@ Estoy desarrollando mis conocimientos en programación y análisis de datos a tr
 
 ##  Actualmente
 
-Profundizando en Python, estadística aplicada y técnicas de análisis de datos, mientras desarrollo proyectos que me permitan aplicar estas herramientas a problemas de investigación social.
+Profundizando en Python, estadística aplicada y técnicas de análisis de datos, con especial interés en el análisis cuantitativo, el desarrollo de modelos predictivos y la aplicación de la ciencia de datos a problemas sociales.
 
-Este perfil recoge proyectos en desarrollo y mi proceso de aprendizaje en ciencia de datos.
+También estoy ampliando mis conocimientos en **R, SQL y Git**, con el objetivo de mejorar mis habilidades en el tratamiento, análisis y gestión de datos, así como en el desarrollo y organización de proyectos.
+
+Este perfil recoge algunos de mis proyectos en desarrollo y mi proceso de aprendizaje en ciencia de datos, a medida que continúo explorando nuevas herramientas y métodos de análisis.
