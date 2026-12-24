@@ -4,7 +4,9 @@ Soy socióloga y estudiante del **Máster en Ciencia de Datos Aplicada a las Cie
 
 Me interesa la intersección entre las ciencias sociales y el análisis de datos: cómo utilizar herramientas computacionales y métodos cuantitativos para estudiar fenómenos sociales, identificar patrones y comprender mejor la realidad.
 
-Mi objetivo es desarrollar un perfil orientado al **análisis de datos**, combinando conocimiento sociológico, programación y métodos estadísticos.
+Estoy desarrollando mis conocimientos en programación y análisis de datos a través de proyectos propios y prácticas académicas, con especial interés en la aplicación de métodos estadísticos a problemas sociales.
+
+
 
 ##  Áreas de interés
 
