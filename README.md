@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hola, soy Ana 
 
-<!--
-**analopezmartin04-web/analopezmartin04-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Soy socióloga y estudiante del **Máster en Ciencia de Datos Aplicada a las Ciencias Sociales en la Universidad de Granada (UGR)**.
 
-Here are some ideas to get you started:
+Me interesa la intersección entre las ciencias sociales y el análisis de datos: cómo utilizar herramientas computacionales y métodos cuantitativos para estudiar fenómenos sociales, identificar patrones y comprender mejor la realidad.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mi objetivo es desarrollar un perfil orientado al **análisis de datos**, combinando conocimiento sociológico, programación y métodos estadísticos.
+
+##  Áreas de interés
+
+- Análisis cuantitativo e investigación social
+- Desigualdad, comportamiento social y consumo
+- Estadística aplicada y modelización
+- Análisis exploratorio, aprendizaje supervisado y no supervisado
+- Visualización y comunicación de datos
+
+##  Herramientas
+
+- **Python:** pandas, NumPy, análisis y procesamiento de datos
+- **R:** análisis estadístico y tratamiento de encuestas
+- **SPSS y Excel:** análisis cuantitativo y gestión de datos
+- **Gephi:** análisis y visualización de redes
+- **QGIS:** análisis espacial y cartografía
+
+##  Proyectos
+
+- [ine-tablas](https://github.com/analopezmartin04-web/ine-tablas) — Herramientas para obtener, procesar y analizar datos del Instituto Nacional de Estadística mediante Python.
+- [encuestas-r](https://github.com/analopezmartin04-web/encuestas-r) — Recursos y funciones en R para el tratamiento y análisis de datos procedentes de encuestas.
+
+##  Actualmente
+
+Profundizando en Python, estadística aplicada y técnicas de análisis de datos, mientras desarrollo proyectos que me permitan aplicar estas herramientas a problemas de investigación social.
+
+Este perfil recoge proyectos en desarrollo y mi proceso de aprendizaje en ciencia de datos.
